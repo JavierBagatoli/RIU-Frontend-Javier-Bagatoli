@@ -9,5 +9,5 @@ import { HeroPage } from './feature/hero/hero-page/hero-page.component';
   styleUrl: './app.scss',
 })
 export class App {
-  protected readonly title = signal('RUI-Frontend-Javier-Bagatoli');
+  protected readonly title = signal('RIU-Frontend-Javier-Bagatoli');
 }

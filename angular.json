@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "RUI-Frontend-Javier-Bagatoli": {
+    "RIU-Frontend-Javier-Bagatoli": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -26,9 +26,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss"
-            ]
+            "styles": ["src/styles.scss"]
           },
           "configurations": {
             "production": {
@@ -58,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "RUI-Frontend-Javier-Bagatoli:build:production"
+              "buildTarget": "RIU-Frontend-Javier-Bagatoli:build:production"
             },
             "development": {
-              "buildTarget": "RUI-Frontend-Javier-Bagatoli:build:development"
+              "buildTarget": "RIU-Frontend-Javier-Bagatoli:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -80,9 +78,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss"
-            ]
+            "styles": ["src/styles.scss"]
           }
         }
       }

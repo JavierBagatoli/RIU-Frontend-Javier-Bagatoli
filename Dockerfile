@@ -8,4 +8,4 @@ COPY . .
 RUN pnpm run build
 RUN npm install -g serve
 EXPOSE 80
-CMD ["serve", "-s", "dist/RUI-Frontend-Javier-Bagatoli/browser", "-l", "80"]
+CMD ["serve", "-s", "dist/RIU-Frontend-Javier-Bagatoli/browser", "-l", "80"]
